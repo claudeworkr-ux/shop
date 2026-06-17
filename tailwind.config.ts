@@ -9,13 +9,14 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink: "#0A0A0A",
-        chalk: "#FAFAFA",
+        chalk: "#0C0C0C",
+        ink: "#F0EDE6",
+        surface: "#161616",
+        panel: "#080808",
         sand: "#C4A882",
-        "sand-light": "#EDE4D8",
-        muted: "#8B8B8B",
-        surface: "#F5F2EE",
-        border: "#E8E3DC",
+        "sand-light": "#1A1714",
+        border: "#222222",
+        muted: "#585858",
       },
       fontFamily: {
         sans: ["var(--font-inter)", "system-ui", "sans-serif"],

@@ -46,14 +46,13 @@ function CatalogContent() {
 
   return (
     <div className="pt-16 md:pt-20">
-      <section className="py-16 md:py-20 bg-surface">
+      <section className="py-16 md:py-20 bg-panel">
         <div className="page-container">
           <p className="text-[10px] tracking-[0.4em] uppercase text-muted mb-4">Магазин</p>
-          <h1 className="font-serif text-5xl md:text-6xl">Каталог</h1>
+          <h1 className="font-serif text-5xl md:text-6xl text-ink">Каталог</h1>
         </div>
       </section>
 
-      {/* Filter bar */}
       <div className="sticky top-16 md:top-20 z-20 bg-chalk/95 backdrop-blur-sm border-b border-border">
         <div className="page-container py-3.5">
           <div className="flex items-center justify-between gap-4">
@@ -64,8 +63,8 @@ function CatalogContent() {
                   onClick={() => setCategory(cat.value)}
                   className={`flex-shrink-0 px-4 py-1.5 text-[11px] tracking-widest uppercase border transition-colors duration-200 ${
                     category === cat.value
-                      ? "bg-ink text-chalk border-ink"
-                      : "border-border hover:border-ink/50"
+                      ? "bg-sand text-chalk border-sand"
+                      : "border-border text-muted hover:border-sand/50 hover:text-ink"
                   }`}
                 >
                   {cat.label}
@@ -75,25 +74,24 @@ function CatalogContent() {
             <select
               value={sort}
               onChange={(e) => setSort(e.target.value)}
-              className="hidden md:block text-[11px] tracking-widest uppercase border border-border px-3 py-1.5 outline-none focus:border-ink bg-transparent cursor-pointer"
+              className="hidden md:block text-[11px] tracking-widest uppercase border border-border px-3 py-1.5 outline-none focus:border-sand bg-surface text-ink cursor-pointer"
             >
               {SORT_OPTIONS.map((o) => (
-                <option key={o.value} value={o.value}>{o.label}</option>
+                <option key={o.value} value={o.value} className="bg-surface text-ink">{o.label}</option>
               ))}
             </select>
           </div>
         </div>
       </div>
 
-      {/* Mobile sort */}
       <div className="md:hidden page-container pt-4 pb-2">
         <select
           value={sort}
           onChange={(e) => setSort(e.target.value)}
-          className="text-[11px] tracking-widest uppercase border border-border px-3 py-2 outline-none focus:border-ink bg-transparent cursor-pointer w-full"
+          className="text-[11px] tracking-widest uppercase border border-border px-3 py-2 outline-none focus:border-sand bg-surface text-ink cursor-pointer w-full"
         >
           {SORT_OPTIONS.map((o) => (
-            <option key={o.value} value={o.value}>{o.label}</option>
+            <option key={o.value} value={o.value} className="bg-surface text-ink">{o.label}</option>
           ))}
         </select>
       </div>
@@ -101,7 +99,7 @@ function CatalogContent() {
       <div className="page-container py-8 md:py-14">
         {filtered.length === 0 ? (
           <div className="py-32 text-center">
-            <p className="font-serif text-2xl mb-3">Нічого не знайдено</p>
+            <p className="font-serif text-2xl mb-3 text-ink">Нічого не знайдено</p>
             <p className="text-muted text-sm mb-8">Спробуйте змінити фільтри</p>
             <button onClick={() => setCategory("all")} className="btn-ghost text-xs">
               Скинути фільтри

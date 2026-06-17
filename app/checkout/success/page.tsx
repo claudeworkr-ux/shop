@@ -1,18 +1,22 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
+import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { CheckCircle } from "lucide-react";
 import { useCart } from "@/lib/store";
+import { Suspense } from "react";
 
-export default function SuccessPage() {
+function SuccessContent() {
   const { clearCart } = useCart();
+  const searchParams = useSearchParams();
+  const [orderId] = useState(
+    searchParams.get("id") || `NOIR-${Math.random().toString(36).slice(2, 8).toUpperCase()}`
+  );
 
   useEffect(() => {
     clearCart();
   }, [clearCart]);
-
-  const orderNumber = `NOIR-${Math.random().toString(36).slice(2, 8).toUpperCase()}`;
 
   return (
     <div className="min-h-screen flex items-center justify-center px-4 pt-20">
@@ -21,15 +25,15 @@ export default function SuccessPage() {
           <CheckCircle size={64} strokeWidth={1} className="text-sand" />
         </div>
 
-        <h1 className="font-serif text-4xl mb-3">Замовлення прийнято!</h1>
+        <h1 className="font-serif text-4xl mb-3 text-ink">Замовлення прийнято!</h1>
         <p className="text-muted text-sm mb-2">Номер замовлення:</p>
-        <p className="font-sans text-lg font-semibold tracking-widest mb-6 text-sand">{orderNumber}</p>
+        <p className="font-sans text-lg font-semibold tracking-widest mb-6 text-sand">{orderId}</p>
 
         <p className="text-sm text-muted leading-relaxed mb-8 max-w-sm mx-auto">
           Ми зателефонуємо або напишемо вам у месенджер протягом години для підтвердження замовлення.
         </p>
 
-        <div className="border border-border p-5 mb-8 text-left space-y-3">
+        <div className="border border-border bg-surface p-5 mb-8 text-left space-y-3">
           <p className="text-xs tracking-widest uppercase text-muted">Що далі</p>
           {[
             "Ми підтвердимо наявність і зв'яжемося з вами",
@@ -51,5 +55,13 @@ export default function SuccessPage() {
         </div>
       </div>
     </div>
+  );
+}
+
+export default function SuccessPage() {
+  return (
+    <Suspense fallback={<div className="min-h-screen flex items-center justify-center text-muted text-sm">Завантаження…</div>}>
+      <SuccessContent />
+    </Suspense>
   );
 }

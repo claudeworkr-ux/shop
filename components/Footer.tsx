@@ -2,12 +2,12 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="bg-ink text-chalk">
+    <footer className="bg-panel text-ink border-t border-border">
       <div className="page-container py-16 md:py-20">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-10">
           <div className="col-span-2 md:col-span-1">
-            <div className="font-serif text-3xl tracking-[0.35em] mb-3">NOIR</div>
-            <p className="text-chalk/50 text-sm leading-relaxed mb-6">
+            <div className="font-serif text-3xl tracking-[0.35em] mb-3 text-ink">NOIR</div>
+            <p className="text-muted text-sm leading-relaxed mb-6">
               Носи різницю.
               <br />
               Доставка по всій Україні.
@@ -24,7 +24,7 @@ export default function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={s.label}
-                  className="w-9 h-9 border border-chalk/20 flex items-center justify-center hover:border-sand hover:text-sand transition-colors text-xs tracking-wider"
+                  className="w-9 h-9 border border-border flex items-center justify-center hover:border-sand hover:text-sand transition-colors text-xs tracking-wider text-muted"
                 >
                   {s.abbr}
                 </a>
@@ -43,7 +43,7 @@ export default function Footer() {
                 { href: "/catalog?category=sneakers", label: "Кросівки" },
               ].map((l) => (
                 <li key={l.href}>
-                  <Link href={l.href} className="text-sm text-chalk/60 hover:text-sand transition-colors">
+                  <Link href={l.href} className="text-sm text-muted hover:text-sand transition-colors">
                     {l.label}
                   </Link>
                 </li>
@@ -61,7 +61,7 @@ export default function Footer() {
                 { href: "/about#contacts", label: "Контакти" },
               ].map((l) => (
                 <li key={l.href}>
-                  <Link href={l.href} className="text-sm text-chalk/60 hover:text-sand transition-colors">
+                  <Link href={l.href} className="text-sm text-muted hover:text-sand transition-colors">
                     {l.label}
                   </Link>
                 </li>
@@ -73,17 +73,17 @@ export default function Footer() {
             <h4 className="text-[10px] tracking-widest uppercase text-sand mb-5">Зв&apos;язок</h4>
             <ul className="flex flex-col gap-3">
               <li>
-                <a href="https://wa.me/380991234567" target="_blank" rel="noopener noreferrer" className="text-sm text-chalk/60 hover:text-sand transition-colors">
+                <a href="https://wa.me/380991234567" target="_blank" rel="noopener noreferrer" className="text-sm text-muted hover:text-sand transition-colors">
                   WhatsApp
                 </a>
               </li>
               <li>
-                <a href="https://t.me/yourstore" target="_blank" rel="noopener noreferrer" className="text-sm text-chalk/60 hover:text-sand transition-colors">
+                <a href="https://t.me/yourstore" target="_blank" rel="noopener noreferrer" className="text-sm text-muted hover:text-sand transition-colors">
                   Telegram
                 </a>
               </li>
               <li>
-                <a href="mailto:hello@noir-store.ua" className="text-sm text-chalk/60 hover:text-sand transition-colors">
+                <a href="mailto:hello@noir-store.ua" className="text-sm text-muted hover:text-sand transition-colors">
                   Email
                 </a>
               </li>
@@ -91,9 +91,9 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-14 pt-8 border-t border-chalk/10 flex flex-col md:flex-row justify-between items-start md:items-center gap-3">
-          <p className="text-[11px] text-chalk/30">© 2024 NOIR. Всі права захищені.</p>
-          <p className="text-[11px] text-chalk/30">
+        <div className="mt-14 pt-8 border-t border-border flex flex-col md:flex-row justify-between items-start md:items-center gap-3">
+          <p className="text-[11px] text-muted/60">© 2024 NOIR. Всі права захищені.</p>
+          <p className="text-[11px] text-muted/60">
             Visa · Mastercard · LiqPay · Monobank · Накладний платіж
           </p>
         </div>

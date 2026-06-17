@@ -32,7 +32,7 @@ export default function CartPage() {
       <div className="pt-20 min-h-screen flex items-center justify-center px-4">
         <div className="text-center">
           <ShoppingBag size={64} strokeWidth={1} className="mx-auto mb-6 text-muted/50" />
-          <p className="font-serif text-3xl mb-3">Кошик порожній</p>
+          <p className="font-serif text-3xl mb-3 text-ink">Кошик порожній</p>
           <p className="text-muted text-sm mb-8 leading-relaxed">Додайте щось із каталогу</p>
           <Link href="/catalog" className="btn-primary">Перейти до каталогу</Link>
         </div>
@@ -43,7 +43,7 @@ export default function CartPage() {
   return (
     <div className="pt-16 md:pt-20">
       <div className="page-container py-12 md:py-20">
-        <h1 className="font-serif text-4xl md:text-5xl mb-2">Кошик</h1>
+        <h1 className="font-serif text-4xl md:text-5xl mb-2 text-ink">Кошик</h1>
         <p className="text-muted text-sm mb-10">
           {items.reduce((s, i) => s + i.quantity, 0)} позиц
           {items.reduce((s, i) => s + i.quantity, 0) === 1 ? "ія" : "ії"}
@@ -61,12 +61,12 @@ export default function CartPage() {
 
                   <div className="flex-1 min-w-0">
                     <div className="flex justify-between gap-2">
-                      <Link href={`/product/${item.product.id}`} className="font-sans text-sm font-medium hover:text-sand transition-colors leading-snug">
+                      <Link href={`/product/${item.product.id}`} className="font-sans text-sm font-medium hover:text-sand transition-colors leading-snug text-ink">
                         {item.product.name}
                       </Link>
                       <button
                         onClick={() => removeItem(item.product.id, item.selectedSize, item.selectedColor.name)}
-                        className="text-muted hover:text-ink transition-colors flex-shrink-0"
+                        className="text-muted hover:text-sand transition-colors flex-shrink-0"
                         aria-label="Видалити"
                       >
                         <X size={16} />
@@ -79,15 +79,15 @@ export default function CartPage() {
 
                     <div className="flex items-center justify-between mt-5">
                       <div className="flex items-center border border-border">
-                        <button onClick={() => updateQuantity(item.product.id, item.selectedSize, item.selectedColor.name, item.quantity - 1)} className="w-9 h-9 flex items-center justify-center hover:bg-surface transition-colors" aria-label="Менше">
+                        <button onClick={() => updateQuantity(item.product.id, item.selectedSize, item.selectedColor.name, item.quantity - 1)} className="w-9 h-9 flex items-center justify-center hover:bg-surface/80 transition-colors text-muted hover:text-ink" aria-label="Менше">
                           <Minus size={12} />
                         </button>
-                        <span className="text-sm w-9 text-center select-none">{item.quantity}</span>
-                        <button onClick={() => updateQuantity(item.product.id, item.selectedSize, item.selectedColor.name, item.quantity + 1)} className="w-9 h-9 flex items-center justify-center hover:bg-surface transition-colors" aria-label="Більше">
+                        <span className="text-sm w-9 text-center select-none text-ink">{item.quantity}</span>
+                        <button onClick={() => updateQuantity(item.product.id, item.selectedSize, item.selectedColor.name, item.quantity + 1)} className="w-9 h-9 flex items-center justify-center hover:bg-surface/80 transition-colors text-muted hover:text-ink" aria-label="Більше">
                           <Plus size={12} />
                         </button>
                       </div>
-                      <p className="font-sans text-sm font-semibold">{formatPrice(item.product.price * item.quantity)}</p>
+                      <p className="font-sans text-sm font-semibold text-ink">{formatPrice(item.product.price * item.quantity)}</p>
                     </div>
                   </div>
                 </li>
@@ -96,13 +96,13 @@ export default function CartPage() {
           </ul>
 
           <div className="h-fit lg:sticky lg:top-28">
-            <div className="bg-surface p-6 md:p-8">
-              <h2 className="font-sans text-[10px] tracking-widest uppercase mb-6">Разом</h2>
+            <div className="bg-surface border border-border p-6 md:p-8">
+              <h2 className="font-sans text-[10px] tracking-widest uppercase mb-6 text-muted">Разом</h2>
 
               <div className="space-y-3 text-sm mb-6">
                 <div className="flex justify-between">
                   <span className="text-muted">Товари</span>
-                  <span>{formatPrice(getTotal())}</span>
+                  <span className="text-ink">{formatPrice(getTotal())}</span>
                 </div>
                 {promoApplied && (
                   <div className="flex justify-between text-sand">
@@ -117,8 +117,8 @@ export default function CartPage() {
               </div>
 
               <div className="border-t border-border pt-4 mb-6 flex justify-between items-baseline">
-                <span className="font-sans text-sm">До оплати</span>
-                <span className="font-sans text-xl font-semibold">{formatPrice(total)}</span>
+                <span className="font-sans text-sm text-muted">До оплати</span>
+                <span className="font-sans text-xl font-semibold text-ink">{formatPrice(total)}</span>
               </div>
 
               <div className="mb-6">
@@ -135,7 +135,7 @@ export default function CartPage() {
                   <button
                     onClick={applyPromo}
                     disabled={promoApplied}
-                    className="px-4 border border-border text-xs tracking-widest uppercase hover:border-ink transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+                    className="px-4 border border-border text-xs tracking-widest uppercase hover:border-sand hover:text-sand transition-colors disabled:opacity-50 disabled:cursor-not-allowed text-muted"
                   >
                     {promoApplied ? "✓" : "OK"}
                   </button>
@@ -147,13 +147,13 @@ export default function CartPage() {
               <Link href="/checkout" className="btn-primary w-full justify-center">
                 Оформити замовлення
               </Link>
-              <Link href="/catalog" className="block text-center text-[11px] tracking-widest uppercase underline underline-offset-4 hover:text-sand transition-colors mt-5">
+              <Link href="/catalog" className="block text-center text-[11px] tracking-widest uppercase underline underline-offset-4 hover:text-sand transition-colors mt-5 text-muted">
                 Продовжити покупки
               </Link>
             </div>
 
             <div className="mt-4 space-y-2">
-              {["🔒 Безпечна оплата", "↩️ Повернення протягом 14 днів", "🚚 Доставка Новою Поштою"].map((line) => (
+              {["Безпечна оплата", "Повернення протягом 14 днів", "Доставка Новою Поштою"].map((line) => (
                 <p key={line} className="text-xs text-muted text-center">{line}</p>
               ))}
             </div>

@@ -42,7 +42,7 @@ export default function SizeChartModal({ isOpen, onClose, type }: Props) {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             onClick={onClose}
-            className="fixed inset-0 bg-ink/50 z-50"
+            className="fixed inset-0 bg-panel/80 z-50 backdrop-blur-sm"
           />
           <motion.div
             key="size-modal"
@@ -50,7 +50,7 @@ export default function SizeChartModal({ isOpen, onClose, type }: Props) {
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.96, y: 10 }}
             transition={{ duration: 0.2 }}
-            className="fixed inset-x-4 top-1/2 -translate-y-1/2 md:inset-auto md:left-1/2 md:-translate-x-1/2 md:w-[480px] bg-chalk z-50 p-6 max-h-[80vh] overflow-y-auto shadow-2xl"
+            className="fixed inset-x-4 top-1/2 -translate-y-1/2 md:inset-auto md:left-1/2 md:-translate-x-1/2 md:w-[480px] bg-surface border border-border z-50 p-6 max-h-[80vh] overflow-y-auto shadow-2xl"
           >
             <div className="flex justify-between items-center mb-6">
               <h3 className="font-serif text-xl tracking-tight">Таблиця розмірів</h3>

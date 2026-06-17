@@ -23,7 +23,6 @@ export default function Navbar() {
   }, []);
 
   const count = mounted ? getCount() : 0;
-  const isDark = isHeroPage && !scrolled && !menuOpen;
 
   return (
     <header
@@ -40,16 +39,14 @@ export default function Navbar() {
           <button
             onClick={() => setMenuOpen((v) => !v)}
             aria-label="Меню"
-            className={`md:hidden p-2 transition-colors ${isDark ? "text-chalk" : "text-ink"}`}
+            className="md:hidden p-2 text-ink transition-colors"
           >
             {menuOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
 
           <Link
             href="/"
-            className={`font-serif text-2xl tracking-[0.35em] font-bold absolute left-1/2 -translate-x-1/2 md:static md:translate-x-0 transition-colors ${
-              isDark ? "text-chalk" : "text-ink"
-            }`}
+            className="font-serif text-2xl tracking-[0.35em] font-bold absolute left-1/2 -translate-x-1/2 md:static md:translate-x-0 text-ink transition-colors"
           >
             NOIR
           </Link>
@@ -63,9 +60,7 @@ export default function Navbar() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`text-xs tracking-widest uppercase hover:text-sand transition-colors ${
-                  isDark ? "text-chalk/80" : "text-ink"
-                }`}
+                className="text-xs tracking-widest uppercase text-ink/70 hover:text-sand transition-colors"
               >
                 {link.label}
               </Link>
@@ -75,11 +70,11 @@ export default function Navbar() {
           <button
             onClick={toggleCart}
             aria-label="Кошик"
-            className={`relative p-2 transition-colors ${isDark ? "text-chalk" : "text-ink"}`}
+            className="relative p-2 text-ink transition-colors hover:text-sand"
           >
             <ShoppingBag size={20} />
             {count > 0 && (
-              <span className="absolute -top-0.5 -right-0.5 bg-sand text-ink text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold leading-none">
+              <span className="absolute -top-0.5 -right-0.5 bg-sand text-chalk text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold leading-none">
                 {count > 9 ? "9+" : count}
               </span>
             )}
@@ -104,7 +99,7 @@ export default function Navbar() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
-                className="py-3 text-sm tracking-widest uppercase border-b border-border last:border-0 hover:text-sand transition-colors"
+                className="py-3 text-sm tracking-widest uppercase border-b border-border last:border-0 hover:text-sand transition-colors text-ink"
               >
                 {link.label}
               </Link>

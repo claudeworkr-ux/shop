@@ -31,7 +31,7 @@ export default function CartDrawer() {
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25 }}
             onClick={closeCart}
-            className="fixed inset-0 bg-ink/50 z-40"
+            className="fixed inset-0 bg-panel/80 z-40 backdrop-blur-sm"
           />
 
           <motion.div
@@ -40,13 +40,13 @@ export default function CartDrawer() {
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ type: "tween", duration: 0.32, ease: [0.25, 0.46, 0.45, 0.94] }}
-            className="fixed right-0 top-0 bottom-0 w-full max-w-sm md:max-w-md bg-chalk z-50 flex flex-col shadow-2xl"
+            className="fixed right-0 top-0 bottom-0 w-full max-w-sm md:max-w-md bg-surface z-50 flex flex-col shadow-2xl border-l border-border"
           >
             <div className="flex items-center justify-between px-6 py-5 border-b border-border">
-              <h2 className="font-sans text-xs tracking-widest uppercase font-semibold">
+              <h2 className="font-sans text-xs tracking-widest uppercase font-semibold text-ink">
                 Кошик {getCount() > 0 && `· ${getCount()} шт.`}
               </h2>
-              <button onClick={closeCart} className="p-1 hover:text-sand transition-colors" aria-label="Закрити">
+              <button onClick={closeCart} className="p-1 text-muted hover:text-sand transition-colors" aria-label="Закрити">
                 <X size={18} />
               </button>
             </div>
@@ -56,20 +56,20 @@ export default function CartDrawer() {
                 <div className="flex flex-col items-center justify-center h-full gap-5 text-muted">
                   <ShoppingBag size={52} strokeWidth={1} />
                   <div className="text-center">
-                    <p className="font-sans text-sm tracking-wide mb-1">Кошик порожній</p>
-                    <p className="text-xs text-muted/70">Додайте щось із каталогу</p>
+                    <p className="font-sans text-sm tracking-wide mb-1 text-ink">Кошик порожній</p>
+                    <p className="text-xs text-muted">Додайте щось із каталогу</p>
                   </div>
                   <button onClick={closeCart} className="btn-ghost text-xs">
                     До каталогу →
                   </button>
                 </div>
               ) : (
-                <ul className="divide-y divide-border/60">
+                <ul className="divide-y divide-border">
                   {items.map((item) => {
                     const key = `${item.product.id}-${item.selectedSize}-${item.selectedColor.name}`;
                     return (
                       <li key={key} className="py-4 flex gap-4">
-                        <div className="relative w-20 h-24 bg-surface flex-shrink-0 overflow-hidden">
+                        <div className="relative w-20 h-24 bg-chalk flex-shrink-0 overflow-hidden">
                           <Image src={item.product.images[0]} alt={item.product.name} fill className="object-cover" sizes="80px" />
                         </div>
 
@@ -78,13 +78,13 @@ export default function CartDrawer() {
                             <Link
                               href={`/product/${item.product.id}`}
                               onClick={closeCart}
-                              className="font-sans text-sm font-medium hover:text-sand transition-colors leading-snug"
+                              className="font-sans text-sm font-medium hover:text-sand transition-colors leading-snug text-ink"
                             >
                               {item.product.name}
                             </Link>
                             <button
                               onClick={() => removeItem(item.product.id, item.selectedSize, item.selectedColor.name)}
-                              className="text-muted hover:text-ink transition-colors flex-shrink-0 mt-0.5"
+                              className="text-muted hover:text-sand transition-colors flex-shrink-0 mt-0.5"
                               aria-label="Видалити"
                             >
                               <X size={14} />
@@ -99,21 +99,21 @@ export default function CartDrawer() {
                             <div className="flex items-center border border-border">
                               <button
                                 onClick={() => updateQuantity(item.product.id, item.selectedSize, item.selectedColor.name, item.quantity - 1)}
-                                className="w-8 h-8 flex items-center justify-center hover:bg-surface transition-colors"
+                                className="w-8 h-8 flex items-center justify-center hover:bg-chalk/50 transition-colors text-muted hover:text-ink"
                                 aria-label="Менше"
                               >
                                 <Minus size={11} />
                               </button>
-                              <span className="text-sm w-7 text-center select-none">{item.quantity}</span>
+                              <span className="text-sm w-7 text-center select-none text-ink">{item.quantity}</span>
                               <button
                                 onClick={() => updateQuantity(item.product.id, item.selectedSize, item.selectedColor.name, item.quantity + 1)}
-                                className="w-8 h-8 flex items-center justify-center hover:bg-surface transition-colors"
+                                className="w-8 h-8 flex items-center justify-center hover:bg-chalk/50 transition-colors text-muted hover:text-ink"
                                 aria-label="Більше"
                               >
                                 <Plus size={11} />
                               </button>
                             </div>
-                            <span className="font-sans text-sm font-semibold">
+                            <span className="font-sans text-sm font-semibold text-ink">
                               {formatPrice(item.product.price * item.quantity)}
                             </span>
                           </div>
@@ -126,10 +126,10 @@ export default function CartDrawer() {
             </div>
 
             {items.length > 0 && (
-              <div className="px-6 py-6 border-t border-border space-y-4">
+              <div className="px-6 py-6 border-t border-border space-y-4 bg-chalk">
                 <div className="flex justify-between items-center">
                   <span className="font-sans text-xs text-muted uppercase tracking-widest">Разом</span>
-                  <span className="font-sans text-xl font-semibold">{formatPrice(getTotal())}</span>
+                  <span className="font-sans text-xl font-semibold text-ink">{formatPrice(getTotal())}</span>
                 </div>
                 <Link href="/checkout" onClick={closeCart} className="btn-primary w-full justify-center">
                   Оформити замовлення
@@ -137,7 +137,7 @@ export default function CartDrawer() {
                 <Link
                   href="/cart"
                   onClick={closeCart}
-                  className="block text-center text-xs tracking-widest uppercase underline underline-offset-4 hover:text-sand transition-colors"
+                  className="block text-center text-xs tracking-widest uppercase underline underline-offset-4 hover:text-sand transition-colors text-muted"
                 >
                   Переглянути кошик
                 </Link>
