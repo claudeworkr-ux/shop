@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *, *::before, *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-chalk text-ink font-sans;
+  }
+
+  ::selection {
+    @apply bg-sand/30 text-ink;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-surface;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-sand rounded-full;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-ink text-chalk font-sans text-sm tracking-widest uppercase px-8 py-4 transition-all duration-300 hover:bg-sand hover:text-ink active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 border border-ink text-ink font-sans text-sm tracking-widest uppercase px-8 py-4 transition-all duration-300 hover:bg-ink hover:text-chalk active:scale-[0.98];
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 text-ink font-sans text-sm tracking-widest uppercase underline underline-offset-4 transition-all duration-200 hover:text-sand;
+  }
+
+  .section-title {
+    @apply font-serif text-4xl md:text-5xl leading-tight;
+  }
+
+  .card-hover {
+    @apply transition-transform duration-500 ease-luxury hover:scale-[1.02];
+  }
+
+  .input-field {
+    @apply w-full border border-border bg-white px-4 py-3 text-sm font-sans outline-none focus:border-ink transition-colors duration-200 placeholder:text-muted;
+  }
+
+  .page-container {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .aspect-portrait {
+    aspect-ratio: 3 / 4;
+  }
+}

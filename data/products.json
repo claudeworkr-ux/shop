@@ -1,0 +1,277 @@
+[
+  {
+    "id": "noir-tee-001",
+    "name": "Essential Oversized Tee",
+    "category": "tshirts",
+    "price": 890,
+    "images": [
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80",
+      "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=800&q=80",
+      "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Білий", "hex": "#FAFAFA" },
+      { "name": "Чорний", "hex": "#0A0A0A" },
+      { "name": "Пісочний", "hex": "#C4A882" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "description": "Оверсайз-футболка з 100% бавовни premium-якості. Чистий крій, ідеальна посадка — базовий предмет гардероба, який легко поєднується з чим завгодно.",
+    "material": "100% бавовна, 220 г/м²",
+    "isNew": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 234,
+    "relatedIds": ["noir-shorts-001", "noir-hoodie-001", "noir-tee-002"]
+  },
+  {
+    "id": "noir-tee-002",
+    "name": "Graphic Statement Tee",
+    "category": "tshirts",
+    "price": 990,
+    "images": [
+      "https://images.unsplash.com/photo-1583743089695-4b816a340f82?w=800&q=80",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Чорний", "hex": "#0A0A0A" },
+      { "name": "Білий", "hex": "#FAFAFA" }
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "description": "Футболка з мінімалістичним принтом бренду на грудях. Оверсайз-силует, зміщений плечовий шов, необроблений низ.",
+    "material": "100% бавовна, 240 г/м², пре-стирка",
+    "isNew": false,
+    "isBestseller": true,
+    "rating": 4.8,
+    "reviewCount": 187,
+    "relatedIds": ["noir-tee-001", "noir-shorts-002", "noir-hoodie-002"]
+  },
+  {
+    "id": "noir-tee-003",
+    "name": "V-Neck Essential Tee",
+    "category": "tshirts",
+    "price": 790,
+    "images": [
+      "https://images.unsplash.com/photo-1562157873-818bc0726f68?w=800&q=80",
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Білий", "hex": "#FAFAFA" },
+      { "name": "Чорний", "hex": "#0A0A0A" },
+      { "name": "Кремовий", "hex": "#F5EFE0" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL"],
+    "description": "Легка футболка з V-подібним вирізом для тих, хто цінує простоту. Приталений крій, м'яке відчуття на тілі.",
+    "material": "95% бавовна, 5% еластан, 180 г/м²",
+    "isNew": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 98,
+    "relatedIds": ["noir-tee-001", "noir-shorts-001"]
+  },
+  {
+    "id": "noir-shorts-001",
+    "name": "Relaxed Lounge Shorts",
+    "category": "shorts",
+    "price": 1190,
+    "images": [
+      "https://images.unsplash.com/photo-1591195853828-11db59a44f43?w=800&q=80",
+      "https://images.unsplash.com/photo-1565084888279-aca607ecce0c?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Пісочний", "hex": "#C4A882" },
+      { "name": "Чорний", "hex": "#0A0A0A" },
+      { "name": "Білий", "hex": "#FAFAFA" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "description": "Вільні шорти на широкій резинці з зав'язками. Внутрішні кишені, довжина до середини стегна. Ідеальні для повсякденного образу та відпочинку.",
+    "material": "100% бавовна, 220 г/м², кулірна гладь",
+    "isNew": true,
+    "isBestseller": true,
+    "rating": 4.8,
+    "reviewCount": 156,
+    "relatedIds": ["noir-tee-001", "noir-tee-002", "noir-shorts-002"]
+  },
+  {
+    "id": "noir-shorts-002",
+    "name": "Cargo Technical Shorts",
+    "category": "shorts",
+    "price": 1490,
+    "originalPrice": 1990,
+    "images": [
+      "https://images.unsplash.com/photo-1565084888279-aca607ecce0c?w=800&q=80",
+      "https://images.unsplash.com/photo-1591195853828-11db59a44f43?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Олива", "hex": "#6B7355" },
+      { "name": "Чорний", "hex": "#0A0A0A" },
+      { "name": "Сірий", "hex": "#A0A0A0" }
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "description": "Технічні карго-шорти з чотирма кишенями та накладними боковими кишенями. Регульований низ, застібка фастекс.",
+    "material": "65% поліестер, 35% бавовна, рипстоп",
+    "isNew": false,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 73,
+    "relatedIds": ["noir-tee-001", "noir-tee-002", "noir-sneaker-001"]
+  },
+  {
+    "id": "noir-hoodie-001",
+    "name": "Classic Heavyweight Hoodie",
+    "category": "hoodies",
+    "price": 2490,
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=800&q=80",
+      "https://images.unsplash.com/photo-1618517351616-38fb9c5a9395?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Чорний", "hex": "#0A0A0A" },
+      { "name": "Графіт", "hex": "#3C3C3C" },
+      { "name": "Пісочний", "hex": "#C4A882" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "description": "Важке флісове худі з об'ємним капюшоном, широкими резинками та фронтальною кишенею-кенгуру. Оверсайз-посадка, щільна тканина.",
+    "material": "80% бавовна, 20% поліестер, 400 г/м², флісова підкладка",
+    "isNew": false,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 312,
+    "relatedIds": ["noir-tee-001", "noir-shorts-001", "noir-hoodie-002"]
+  },
+  {
+    "id": "noir-hoodie-002",
+    "name": "Premium Zip Hoodie",
+    "category": "hoodies",
+    "price": 3190,
+    "images": [
+      "https://images.unsplash.com/photo-1618517351616-38fb9c5a9395?w=800&q=80",
+      "https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Кремовий", "hex": "#F5EFE0" },
+      { "name": "Чорний", "hex": "#0A0A0A" }
+    ],
+    "sizes": ["S", "M", "L", "XL", "XXL"],
+    "description": "Худі на блискавці YKK з металевими карабінами. Внутрішні шви проклеєні, накладні кишені на блискавках. Тонкий фліс для міжсезоння.",
+    "material": "70% бавовна, 30% поліестер, 320 г/м²",
+    "isNew": true,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 64,
+    "relatedIds": ["noir-tee-001", "noir-sneaker-001", "noir-hoodie-001"]
+  },
+  {
+    "id": "noir-sneaker-001",
+    "name": "Air Runner Pro",
+    "category": "sneakers",
+    "price": 4990,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80",
+      "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Білий/Червоний", "hex": "#F5F5F5" },
+      { "name": "Білий/Пісочний", "hex": "#EDE4D8" }
+    ],
+    "sizes": ["36", "37", "38", "39", "40", "41", "42", "43", "44", "45"],
+    "description": "Легкі бігові кросівки на амортизуючій підошві. Дихаючий сітчастий верх, гумова підошва з протектором, TPU-вставки для підтримки.",
+    "material": "Верх: поліестерна сітка + ПУ-накладки. Підошва: EVA + гума",
+    "isNew": true,
+    "isBestseller": true,
+    "rating": 4.7,
+    "reviewCount": 428,
+    "relatedIds": ["noir-tee-001", "noir-shorts-001", "noir-sneaker-002"]
+  },
+  {
+    "id": "noir-sneaker-002",
+    "name": "Low Top Classic",
+    "category": "sneakers",
+    "price": 3990,
+    "images": [
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800&q=80",
+      "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Білий", "hex": "#FAFAFA" },
+      { "name": "Чорний", "hex": "#0A0A0A" }
+    ],
+    "sizes": ["36", "37", "38", "39", "40", "41", "42", "43", "44", "45"],
+    "description": "Класичні низькі кеди зі шкіряним верхом. Мінімалістичний дизайн, вулканізована гумова підошва, комфортна устілка.",
+    "material": "Верх: штучна шкіра. Підошва: вулканізована гума",
+    "isNew": false,
+    "isBestseller": true,
+    "rating": 4.8,
+    "reviewCount": 289,
+    "relatedIds": ["noir-tee-002", "noir-shorts-002", "noir-sneaker-001"]
+  },
+  {
+    "id": "noir-sneaker-003",
+    "name": "Chunky Platform Sneaker",
+    "category": "sneakers",
+    "price": 5990,
+    "originalPrice": 7990,
+    "images": [
+      "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=800&q=80",
+      "https://images.unsplash.com/photo-1552346154-21d32810aba3?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Білий/Чорний", "hex": "#F0F0F0" },
+      { "name": "Весь чорний", "hex": "#1A1A1A" }
+    ],
+    "sizes": ["36", "37", "38", "39", "40", "41", "42", "43", "44", "45"],
+    "description": "Об'ємні кросівки на платформі 4 см. Багатошарова підошва, змішані текстури верху, металеві накладки на носку.",
+    "material": "Верх: сітка + замша + ПУ. Підошва: багатошарова EVA + гума",
+    "isNew": true,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 112,
+    "relatedIds": ["noir-tee-001", "noir-shorts-001", "noir-sneaker-002"]
+  },
+  {
+    "id": "noir-hoodie-003",
+    "name": "Half-Zip Pullover",
+    "category": "hoodies",
+    "price": 2790,
+    "images": [
+      "https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=800&q=80",
+      "https://images.unsplash.com/photo-1618517351616-38fb9c5a9395?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Пісочний", "hex": "#C4A882" },
+      { "name": "Графіт", "hex": "#3C3C3C" },
+      { "name": "Білий", "hex": "#FAFAFA" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "description": "Пуловер з напівблискавкою до грудей. Прямий крій, високий комір-стійка, атласна підкладка блискавки.",
+    "material": "85% бавовна, 15% поліестер, 300 г/м²",
+    "isNew": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 89,
+    "relatedIds": ["noir-tee-001", "noir-shorts-001", "noir-hoodie-001"]
+  },
+  {
+    "id": "noir-tee-004",
+    "name": "Polo Essential",
+    "category": "tshirts",
+    "price": 1190,
+    "images": [
+      "https://images.unsplash.com/photo-1503341504253-dff4815485f1?w=800&q=80",
+      "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80"
+    ],
+    "colors": [
+      { "name": "Білий", "hex": "#FAFAFA" },
+      { "name": "Чорний", "hex": "#0A0A0A" },
+      { "name": "Пісочний", "hex": "#C4A882" }
+    ],
+    "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+    "description": "Строге поло з піке-бавовни. Комір з жорстким контуром, три перламутрові ґудзики, бічні розрізи.",
+    "material": "100% бавовна піке, 220 г/м²",
+    "isNew": false,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 55,
+    "relatedIds": ["noir-shorts-001", "noir-shorts-002", "noir-sneaker-002"]
+  }
+]
